@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+bun.lock
+
+# Environment variables and secrets
+.env
+.env.*
+server/.env
+local.properties
+!.env.example
+!server/.env.example
+*.key
+*.crt
+*.pem
+server/certs/*.key
+server/certs/*.crt
+
+# Build output & caches
+dist/
+build/
+.next/
+out/
+coverage/
+.gradle/
+.kotlin/
+app/build/
+apps/**/build/
+apps/**/.dart_tool/
+apps/**/ephemeral/
+.artifacts/
+
+# Large binaries & APK exports (GitHub 100MB limit)
+*.apk
+*.aab
+*.ipa
+*.app
+exports/
+apps/**/exports/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+local.properties
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary & local runtime data files
+*.tmp
+*.bak
+server/data/users.json
+server/data/devices.json
+server/data/history.json

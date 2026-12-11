@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "functions": {
+    "api/**/*.js": {
+      "includeFiles": "web/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/env.js", "destination": "/api/env.js" },
+    { "source": "/api/(.*)", "destination": "/api/[...path].js" },
+    { "source": "/socket.io/(.*)", "destination": "/api/[...path].js" },
+    { "source": "/(.*)", "destination": "/api/[...path].js" }
+  ]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Material3 bridge theme — delegates to Compose MaterialTheme for all styling.
+        The windowBackground prevents a white flash before Compose renders.
+    -->
+    <style name="Theme.AndroidMacTransfer" parent="android:Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

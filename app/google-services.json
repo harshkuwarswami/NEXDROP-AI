@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897203567606",
+    "project_id": "studio-9247089710-a8c6f",
+    "storage_bucket": "studio-9247089710-a8c6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897203567606:android:afc9dafc1d8f7f1fe865d7",
+        "android_client_info": {
+          "package_name": "com.androidmactransfer.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmXe_F64SniWk5-C6RyOWxkFFINt-bJzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

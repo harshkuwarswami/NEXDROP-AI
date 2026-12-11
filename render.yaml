@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: nexdrop-signaling
+    env: node
+    plan: free
+    buildCommand: npm install --omit=dev && cd server && npm install --omit=dev
+    startCommand: node server/src/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ENABLE_HTTPS
+        value: "false"
+      - key: CORS_ORIGIN
+        value: https://nex-drop-website.vercel.app
+      - key: SITE_URL
+        value: https://nex-drop-website.vercel.app
+      - key: STUN_SERVER
+        value: stun:stun.l.google.com:19302
+      - key: TURN_SERVER
+        sync: false
+      - key: TURN_SHARED_SECRET
+        sync: false
